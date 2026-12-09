@@ -1,7 +1,5 @@
 # Agent 指令治理與上下文效益審計
 
-## 第一部分：中文翻譯
-
 審查此 Repository 中所有未結構化、面向 Agent 的文字內容（包括 AGENTS.md、Skills、Cursor Rules、架構／規格 Markdown 文件），並盡可能以可執行程式碼、型別、Lint 規則及測試取代這些文字。接著，透過實證方式驗證哪些文字確實值得占用上下文視窗。
 
 ### 1. 盤點（Inventory）
@@ -33,7 +31,7 @@
 
 ---
 
-## 第二部分：English Original
+## 英文原文
 
 Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
 
